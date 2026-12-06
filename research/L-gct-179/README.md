@@ -14,9 +14,13 @@ claim as a lead to check, and read each file's own status lines.
 - `NOTES.md`: the first round on the unit itself. Numerical searches (with positive controls one dimension
   lower), small exact results, and the conjecture that the maximum is m + n - 3 (6 for 4 x 5), so that the
   unit's 7 would not exist. One correction from a later round is marked inline.
-- Two further write-ups (a consolidated argument for D(3,5) = 5 by a case split into 57 types, and an
-  independent attempt to refute it) will be added here once the related units are settled. D(3,5) = 5 does
-  **not** settle L-gct-179 either way; it only bounds the row slices of a hypothetical 7.
+- `D35.md`: the consolidated argument for D(3,5) = 5 by a case split into 57 types (hand and
+  computer-assisted, agent-refereed).
+- `REDTEAM.md`: an independent attempt to refute it (not refuted, no gap found; limits stated).
+- Since these were written, the upper bound D(3,5) <= 5 has been proved in Lean as the project units
+  L-gct-349 and L-gct-350, both accepted by the project's checker (2026-12-06); their combination, L-gct-348, is
+  not yet checked. D(3,5) = 5 does **not** settle L-gct-179 either way; it only bounds the row slices of a
+  hypothetical 7.
 
 Labels such as `r9a`, `r11b` or `r15a` are agent rounds (round number, then agent a or b); files they cite
 (`rNx/...`, `*.py`, `*.sing`, logs) are scratch work and are not published here.
@@ -42,12 +46,12 @@ on these points. Project unit ids below 100 are zero-padded in the project's rec
 | the 6-dimensional cube-root example with a zero-sum row | in the family of L-gct-180 (not compared entry by entry) |
 | first-order extension space W (extend.py) | L-gct-083 (gradient span bound) |
 | rank-one facts (NOTES item 11) | L-gct-089, 118, 120, 121 |
-| D(3,5) (write-up to follow) | L-gct-157 (3 x q, zero row sums, e_2 = e_3 = 0: dim <= q - 1) gives L-gct-156: D(3,q) <= q + 1, checked; D(3,5) = 5 would sharpen this by one at q = 5 |
+| D(3,5) (`D35.md`) | L-gct-157 (3 x q, zero row sums, e_2 = e_3 = 0: dim <= q - 1) gives L-gct-156: D(3,q) <= q + 1, checked; D(3,5) = 5 sharpens this by one at q = 5. Since 2026-12-06: L-gct-349 and L-gct-350 checked (our Lean proofs), L-gct-348 (the bound) not yet |
 | Z5-invariant case (NOTES items 16-17) | per our map, L-gct-211 (prime n, L invariant under the row n-cycle: dim <= n - 1) covers it; the transfer to the 4 x 5 column 5-cycle is our own reading, unrefereed |
 | upper bound for the unit's shape | L-gct-215 proves dim <= 7 for 4 x 5, so L-gct-179 asks exactly for the ceiling |
 
-Not found among the project's units when we looked: D(3,4) = 4, D(3,5) = 5 as a full proof (the project has
-open units on D(3,5)), the zero-sum-row case at 4 x 5 (NOTES item 10), and most of the case lemmas of the D(3,5) write-up.
+Not found among the project's units when we looked (2026-12-05): D(3,4) = 4, D(3,5) = 5 as a full proof (the
+project has since added L-gct-348 to L-gct-350 for it, see the table), the zero-sum-row case at 4 x 5 (NOTES item 10), and most of the case lemmas of the D(3,5) write-up.
 
 ## Other public work on L-gct-179
 
